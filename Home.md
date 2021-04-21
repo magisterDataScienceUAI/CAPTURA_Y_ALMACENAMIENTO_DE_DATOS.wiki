@@ -1,0 +1,1 @@
+Welcome to the CAPTURA_Y_ALMACENAMIENTO_DE_DATOS wiki!
